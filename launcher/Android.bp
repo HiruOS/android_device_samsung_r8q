@@ -1,0 +1,13 @@
+// Launcher Trebuchet nav_fix6 do Hirumisu (MD5 ef196c44ef34856ba9bc9f6700578775),
+// re-assinado na build com a chave hirumi platform.
+android_app_import {
+    name: "Launcher3QuickStepHirumisu",
+    apk: "Launcher3QuickStep.apk",
+    certificate: "platform",
+    privileged: true,
+    product_specific: true,
+    overrides: ["Launcher3QuickStep", "Launcher3", "NexusLauncherRelease"],
+    dex_preopt: {
+        enabled: false,
+    },
+}

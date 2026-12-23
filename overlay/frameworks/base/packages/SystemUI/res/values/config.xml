@@ -44,4 +44,9 @@
          brightness, suitable to listen to while the device is asleep (e.g. during
          always-on display) -->
     <string name="doze_brightness_sensor_type" translatable="false">com.samsung.sensor.aod_brightness</string>
+    <!-- HiruOS 1.2: tiles padrao da central (conectividade completa + scanner);
+         so afeta instalacao limpa, tiles salvos do usuario nao mudam -->
+    <string name="quick_settings_tiles_default_split" translatable="false">
+        wifi,bt,cell,cast,dnd,wallet,airplane,rotation,flashlight,hotspot,vpn,qr_code_scanner,battery,alarm,controls,screenrecord
+    </string>
 </resources>

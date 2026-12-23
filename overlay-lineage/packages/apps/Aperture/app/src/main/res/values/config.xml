@@ -31,4 +31,12 @@
         <item>1</item>  <item>hd|fhd|uhd</item>  <item>30</item> <!-- Front camera 1x-1.2x -->
         <item>2</item>  <item>hd|fhd|uhd</item>  <item>30</item> <!-- Wide angle camera -->
     </string-array>
+    <!-- S20 FE: 0.5x wide, 1x main, 3x tele, up to 30x digital like stock. -->
+    <string-array name="config_logicalZoomRatios">
+        <item>0</item> <item>0.5</item> <item>0.5</item>
+        <item>0</item> <item>1.0</item> <item>1.0</item>
+        <item>0</item> <item>3.0</item> <item>3.0</item>
+        <item>0</item> <item>10.0</item> <item>10.0</item>
+        <item>0</item> <item>30.0</item> <item>30.0</item>
+    </string-array>
 </resources>

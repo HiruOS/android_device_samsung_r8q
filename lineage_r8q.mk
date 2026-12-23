@@ -44,3 +44,7 @@ PRODUCT_BUILD_PROP_OVERRIDES += \
     BuildFingerprint=samsung/r8qxx/r8q:11/RP1A.200720.012/G780GXXSHEYJ1:user/release-keys \
     DeviceProduct=r8qxx \
     SystemName=r8qxx
+
+# HiruOS: português padrão
+PRODUCT_LOCALES := pt_BR en_US
+PRODUCT_PRODUCT_PROPERTIES += ro.product.locale=pt-BR

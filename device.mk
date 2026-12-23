@@ -86,3 +86,26 @@ $(call soong_config_set,surfaceflinger,udfps_lib,//hardware/samsung/fingerprint:
 
 # Inherit r8q blobs
 $(call inherit-product, vendor/samsung/r8q/r8q-vendor.mk)
+
+# HiruOS: Trebuchet nav_fix6 (Hirumisu) como launcher do sistema
+PRODUCT_PACKAGES += \
+    Launcher3QuickStepHirumisu
+
+PRODUCT_COPY_FILES += \
+    $(LOCAL_PATH)/configs/permissions/privapp-permissions-launcher3quickstep.xml:$(TARGET_COPY_OUT_PRODUCT)/etc/permissions/privapp-permissions-launcher3quickstep.xml
+
+# HiruOS 1.3: gravador de voz EvoX de volta
+PRODUCT_PACKAGES += Recorder
+
+# HiruOS 1.3: seletores de animacao e icone FOD (igual EvoX)
+PRODUCT_PACKAGES += UdfpsAnimations UdfpsIcons
+
+
+# HiruOS 1.9: janelas de forma livre (freeform) declaradas tambem no system,
+# alem do product (vendor/lineage common_mobile), pra feature aparecer no
+# pm list features em qualquer rota de montagem.
+PRODUCT_COPY_FILES += \
+    frameworks/native/data/etc/android.software.freeform_window_management.xml:$(TARGET_COPY_OUT_SYSTEM)/etc/permissions/android.software.freeform_window_management.xml \
+    frameworks/native/data/etc/android.software.freeform_window_management.xml:$(TARGET_COPY_OUT_SYSTEM_EXT)/etc/permissions/android.software.freeform_window_management.xml \
+    frameworks/native/data/etc/android.software.freeform_window_management.xml:$(TARGET_COPY_OUT_VENDOR)/etc/permissions/android.software.freeform_window_management.xml \
+    frameworks/native/data/etc/android.software.freeform_window_management.xml:$(TARGET_COPY_OUT_ODM)/etc/permissions/android.software.freeform_window_management.xml

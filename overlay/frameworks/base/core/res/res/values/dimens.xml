@@ -37,4 +37,7 @@
          -->
     <dimen name="status_bar_height_portrait">@dimen/status_bar_height</dimen>
 
+    <dimen name="navigation_bar_height">48dp</dimen>
+    <dimen name="navigation_bar_height_landscape">48dp</dimen>
+    <dimen name="navigation_bar_frame_height">@dimen/navigation_bar_height</dimen>
 </resources>
