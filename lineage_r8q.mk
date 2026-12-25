@@ -48,3 +48,4 @@ PRODUCT_BUILD_PROP_OVERRIDES += \
 # HiruOS: português padrão
 PRODUCT_LOCALES := pt_BR en_US
 PRODUCT_PRODUCT_PROPERTIES += ro.product.locale=pt-BR
+

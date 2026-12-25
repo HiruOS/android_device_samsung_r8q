@@ -89,10 +89,13 @@ $(call inherit-product, vendor/samsung/r8q/r8q-vendor.mk)
 
 # HiruOS: Trebuchet nav_fix6 (Hirumisu) como launcher do sistema
 PRODUCT_PACKAGES += \
-    Launcher3QuickStepHirumisu
+    Launcher3QuickStepHirumisu \
+    privapp_whitelist_com.android.launcher3 \
+    privapp_whitelist_com.android.launcher3-extra
 
 PRODUCT_COPY_FILES += \
-    $(LOCAL_PATH)/configs/permissions/privapp-permissions-launcher3quickstep.xml:$(TARGET_COPY_OUT_PRODUCT)/etc/permissions/privapp-permissions-launcher3quickstep.xml
+    $(LOCAL_PATH)/configs/permissions/privapp-permissions-launcher3quickstep.xml:$(TARGET_COPY_OUT_PRODUCT)/etc/permissions/privapp-permissions-launcher3quickstep.xml \
+    $(LOCAL_PATH)/configs/permissions/privapp-permissions-launcher3quickstep.xml:$(TARGET_COPY_OUT_SYSTEM_EXT)/etc/permissions/privapp-permissions-launcher3quickstep.xml
 
 # HiruOS 1.3: gravador de voz EvoX de volta
 PRODUCT_PACKAGES += Recorder
